@@ -1,0 +1,390 @@
+{
+  "modules": [
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "DLY",
+      "ext_bytes": 159200,
+      "hint": "warm BBD-style echo, 900 ms",
+      "id": "06d20ada",
+      "module": "adelay",
+      "name": "Analog Delay",
+      "params": 7,
+      "src": "library/analog_delay.c",
+      "state_bytes": 24,
+      "tag": "ADL",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "CAB",
+      "ext_bytes": 0,
+      "hint": "open-back 1x12 American combo",
+      "id": "ae80d710",
+      "module": "c1o",
+      "name": "1x12 Open",
+      "params": 4,
+      "src": "library/cab_1x12_open.c",
+      "state_bytes": 392,
+      "tag": "C1O",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "CAB",
+      "ext_bytes": 0,
+      "hint": "open 2x12, chiming alnico speakers",
+      "id": "8c1bc8f8",
+      "module": "c2c",
+      "name": "2x12 Chime",
+      "params": 4,
+      "src": "library/cab_2x12_chime.c",
+      "state_bytes": 392,
+      "tag": "C2C",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "CAB",
+      "ext_bytes": 0,
+      "hint": "closed 4x12, modern British speakers",
+      "id": "3df94279",
+      "module": "c4m",
+      "name": "4x12 Modern",
+      "params": 4,
+      "src": "library/cab_4x12_modern.c",
+      "state_bytes": 392,
+      "tag": "C4M",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "CAB",
+      "ext_bytes": 0,
+      "hint": "closed 4x12, warm vintage speakers",
+      "id": "b79c8b95",
+      "module": "c4v",
+      "name": "4x12 Vintage",
+      "params": 4,
+      "src": "library/cab_4x12_vintage.c",
+      "state_bytes": 392,
+      "tag": "C4V",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "AMP",
+      "ext_bytes": 0,
+      "hint": "British chime head, class-A top; add a cab",
+      "id": "74ecacfd",
+      "module": "chime_30",
+      "name": "Chime 30",
+      "params": 8,
+      "src": "library/chime_30.c",
+      "state_bytes": 848,
+      "tag": "C30",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "MOD",
+      "ext_bytes": 8192,
+      "hint": "classic analog chorus, one voice",
+      "id": "39941685",
+      "module": "chorus",
+      "name": "Chorus",
+      "params": 4,
+      "src": "library/chorus.c",
+      "state_bytes": 24,
+      "tag": "CHO",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "MOD",
+      "ext_bytes": 8192,
+      "hint": "classic flanger, +- regeneration",
+      "id": "9e8ee51a",
+      "module": "flanger",
+      "name": "Flanger",
+      "params": 5,
+      "src": "library/flanger.c",
+      "state_bytes": 24,
+      "tag": "FLG",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "AMP",
+      "ext_bytes": 0,
+      "hint": "American clean head; put a cab after it",
+      "id": "6e99a5a0",
+      "module": "highway_clean",
+      "name": "Highway Clean",
+      "params": 8,
+      "src": "library/highway_clean.c",
+      "state_bytes": 848,
+      "tag": "HWC",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "DRV",
+      "ext_bytes": 0,
+      "hint": "mid-hump overdrive, soft diodes, 2x oversampled",
+      "id": "ab97bfb5",
+      "module": "mdrive",
+      "name": "Mid Drive",
+      "params": 3,
+      "src": "library/mid_drive.c",
+      "state_bytes": 912,
+      "tag": "MDR",
+      "ver": 2
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "MOD",
+      "ext_bytes": 0,
+      "hint": "analog phaser, 4/6/8 stages",
+      "id": "600e5973",
+      "module": "phaser",
+      "name": "Phaser",
+      "params": 6,
+      "src": "library/phaser.c",
+      "state_bytes": 148,
+      "tag": "PHS",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "DLY",
+      "ext_bytes": 160000,
+      "hint": "stereo ping-pong echo, 450 ms/side",
+      "id": "ceac1ceb",
+      "module": "pingpong",
+      "name": "PingPong",
+      "params": 6,
+      "src": "library/pingpong.c",
+      "state_bytes": 12,
+      "tag": "PPD",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "DRV",
+      "ext_bytes": 0,
+      "hint": "op-amp distortion, rails + hard diodes, 2x oversampled",
+      "id": "e5084b59",
+      "module": "rdist",
+      "name": "OpAmp Dist",
+      "params": 3,
+      "src": "library/opamp_dist.c",
+      "state_bytes": 688,
+      "tag": "OPD",
+      "ver": 2
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "AMP",
+      "ext_bytes": 0,
+      "hint": "modern high-gain head, 3 stages; add a cab",
+      "id": "af405ec9",
+      "module": "rift_51",
+      "name": "Rift 51",
+      "params": 8,
+      "src": "library/rift_51.c",
+      "state_bytes": 872,
+      "tag": "R51",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "DRV",
+      "ext_bytes": 0,
+      "hint": "four-stage sustainer, scooped tone, 2x oversampled",
+      "id": "51276638",
+      "module": "sfuzz",
+      "name": "Sustain Fuzz",
+      "params": 4,
+      "src": "library/sustain_fuzz.c",
+      "state_bytes": 680,
+      "tag": "SUF",
+      "ver": 2
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "DRV",
+      "ext_bytes": 0,
+      "hint": "thick gated fuzz, pinch + tilt EQ, 2x oversampled",
+      "id": "64ed1f65",
+      "module": "sludge",
+      "name": "Sludge Fuzz",
+      "params": 4,
+      "src": "library/sludge_fuzz.c",
+      "state_bytes": 736,
+      "tag": "SLF",
+      "ver": 2
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "MOD",
+      "ext_bytes": 4096,
+      "hint": "three-voice stereo ensemble",
+      "id": "0d1d9c60",
+      "module": "tchorus",
+      "name": "Tri Chorus",
+      "params": 4,
+      "src": "library/tri_chorus.c",
+      "state_bytes": 32,
+      "tag": "TRC",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "AMP",
+      "ext_bytes": 0,
+      "hint": "British crunch head; put a cab after it",
+      "id": "caaf1528",
+      "module": "teatime_800",
+      "name": "Teatime 800",
+      "params": 8,
+      "src": "library/teatime_800.c",
+      "state_bytes": 848,
+      "tag": "T800",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "DRV",
+      "ext_bytes": 0,
+      "hint": "3-mode fuzz: Boost / Fuzz I / Fuzz II, 2x oversampled",
+      "id": "48f99f5a",
+      "module": "titan_fuzz",
+      "name": "Titan Fuzz",
+      "params": 6,
+      "src": "library/titan_fuzz.c",
+      "state_bytes": 888,
+      "tag": "TFZ",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "MOD",
+      "ext_bytes": 4096,
+      "hint": "through-zero tape flanger",
+      "id": "ebdce403",
+      "module": "tzfl",
+      "name": "TZ Flanger",
+      "params": 4,
+      "src": "library/tz_flanger.c",
+      "state_bytes": 24,
+      "tag": "TZF",
+      "ver": 1
+    },
+    {
+      "abi": 1,
+      "arch": [
+        1,
+        2
+      ],
+      "cat": "MOD",
+      "ext_bytes": 0,
+      "hint": "photocell phase vibe, chorus/vibrato",
+      "id": "42054c01",
+      "module": "vibe",
+      "name": "Vibe",
+      "params": 4,
+      "src": "library/vibe.c",
+      "state_bytes": 88,
+      "tag": "VIB",
+      "ver": 1
+    }
+  ],
+  "sdk": {
+    "abi": 1,
+    "arch": {
+      "1": "SHARC ADSP-21573",
+      "2": "Cortex-M7"
+    },
+    "licence": "MIT"
+  }
+}

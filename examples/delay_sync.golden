@@ -1,0 +1,15 @@
+# dlsync golden: fxsdk.py test --bless
+case default e619ef609e30ee7d
+case mono 6f2b3fbbd4fd086d
+case Time.lo 3c529066d02db46d
+case Time.hi 986a9d6ed117cc4f
+case Feedback.lo 986a9d6ed117cc4f
+case Feedback.hi 986a9d6ed117cc4f
+case Mix.lo e336f046dc040cea
+case Mix.hi a72876f798081f98
+case Sync.lo 986a9d6ed117cc4f
+case Sync.hi 986a9d6ed117cc4f
+case Beats.lo 986a9d6ed117cc4f
+case Beats.hi 986a9d6ed117cc4f
+case allmax a1994dcc15f5d82c
+case random 2a94d9f0ca7355f4

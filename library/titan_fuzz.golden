@@ -1,0 +1,17 @@
+# titan_fuzz golden: fxsdk.py test --bless
+case default 729e82091bd901d1
+case mono 91433a5cd4e7d87d
+case Gain.lo b9b197b927144120
+case Gain.hi 2a4dc33cad3663f0
+case Bass.lo 20683114004b31b5
+case Bass.hi 24958995483c5bc4
+case Treble.lo d98a16dae1de15d8
+case Treble.hi 1654b0c61eac7ed7
+case Level.lo 2accea9c700590e6
+case Level.hi 0c83ce44d410217c
+case Mode.lo 26ef2cdcb6a99a15
+case Mode.hi 0d1c3ae7b4450e38
+case Gate.lo 0d1c3ae7b4450e38
+case Gate.hi 0d1c3ae7b4450e38
+case allmax 5b50b668b1bf17d0
+case random 364346165c067f54

@@ -1,0 +1,21 @@
+# teatime_800 golden: fxsdk.py test --bless
+case default 2478de6384f0952f
+case mono 78f8c6953f791d05
+case Gain.lo bca7ccda8abbdd2c
+case Gain.hi 90e45e50986fabe8
+case Bass.lo 6b8cf34c3fd2132e
+case Bass.hi e4c7e819a5959d45
+case Middle.lo f158830b90031ed4
+case Middle.hi ac464966b505dff2
+case Treble.lo b177682b607b961e
+case Treble.hi 168649fa7791d492
+case Presence.lo 2fcd69f40a419990
+case Presence.hi b18cb883a9d1190a
+case Resonance.lo 08cef42fad772de7
+case Resonance.hi 26f3ebe2a3068598
+case Master.lo f81ac2db8841f415
+case Master.hi de9149744ecac683
+case Volume.lo 3b59bc8ffb8115eb
+case Volume.hi dc349d2b343ae838
+case allmax 7c54b496044a1e22
+case random fc7cee7117a1f5ea

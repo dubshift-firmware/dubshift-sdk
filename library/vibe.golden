@@ -1,0 +1,13 @@
+# vibe golden: fxsdk.py test --bless
+case default 1fd0b571fb671e77
+case mono dfbadfa4c8523d51
+case Speed.lo 5b4a65343e78a784
+case Speed.hi 02db6cd50dc2ff06
+case Intensity.lo 41d6083672a7e63e
+case Intensity.hi 77671f22c182c4d9
+case Mode.lo 994edb21763696b0
+case Mode.hi 4d0328ec6e117d15
+case Level.lo 0a96b5984a2069ab
+case Level.hi d82185f6b029082c
+case allmax 66a47c85401d0b51
+case random 2182795a9f75cc2d

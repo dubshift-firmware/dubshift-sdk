@@ -1,0 +1,15 @@
+# te golden: fxsdk.py test --bless
+case default eb864640217709f5
+case mono 5f634299682d7845
+case Time.lo 986a9d6ed117cc4f
+case Time.hi 986a9d6ed117cc4f
+case Feedback.lo 986a9d6ed117cc4f
+case Feedback.hi 986a9d6ed117cc4f
+case Tone.lo 986a9d6ed117cc4f
+case Tone.hi 986a9d6ed117cc4f
+case Wow.lo 986a9d6ed117cc4f
+case Wow.hi 986a9d6ed117cc4f
+case Mix.lo e336f046dc040cea
+case Mix.hi a72876f798081f98
+case allmax 12bc83c793ac02b7
+case random cf58947bdd07ce6a

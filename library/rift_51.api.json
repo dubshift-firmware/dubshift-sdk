@@ -1,0 +1,64 @@
+{
+  "id": "0xaf405ec9",
+  "name": "Rift 51",
+  "nparam": 8,
+  "params": [
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Gain",
+      "unit": 4
+    },
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Bass",
+      "unit": 4
+    },
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Middle",
+      "unit": 4
+    },
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Treble",
+      "unit": 4
+    },
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Presence",
+      "unit": 4
+    },
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Resonance",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Master",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 12,
+      "lo": -30,
+      "name": "Volume",
+      "unit": 3
+    }
+  ],
+  "ver": 1
+}

@@ -1,0 +1,50 @@
+{
+  "id": "0x600e5973",
+  "name": "Phaser",
+  "nparam": 6,
+  "params": [
+    {
+      "flags": 2,
+      "hi": 8,
+      "lo": 0.03,
+      "name": "Rate",
+      "unit": 1
+    },
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Depth",
+      "unit": 4
+    },
+    {
+      "flags": 2,
+      "hi": 2000,
+      "lo": 150,
+      "name": "Center",
+      "unit": 1
+    },
+    {
+      "flags": 33,
+      "hi": 90,
+      "lo": 0,
+      "name": "Feedback",
+      "unit": 4
+    },
+    {
+      "flags": 16,
+      "hi": 2,
+      "lo": 0,
+      "name": "Stages",
+      "unit": 0
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mix",
+      "unit": 4
+    }
+  ],
+  "ver": 1
+}

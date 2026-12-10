@@ -1,0 +1,7 @@
+# gain golden: fxsdk.py test --bless
+case default 1cbdad2b4e6bf4ff
+case mono 1df528b7a2155b59
+case Gain.lo 009babe05075ca70
+case Gain.hi b2d760d5a0f039ae
+case allmax b2aaf2e3b1a4d2c7
+case random ff93b7ccc980c2dc

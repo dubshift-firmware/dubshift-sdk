@@ -1,0 +1,21 @@
+# highway_clean golden: fxsdk.py test --bless
+case default c3c95100228b8c7d
+case mono b4093438b55a1f21
+case Gain.lo 90c46a1a5e4e9b3c
+case Gain.hi 8e1245bc34529973
+case Bass.lo 07b8b010397924bc
+case Bass.hi a2dfcfc933029321
+case Middle.lo 0928612147f07256
+case Middle.hi e4a136489cabf056
+case Treble.lo a64d25f341dfda04
+case Treble.hi bf24df288d46176a
+case Presence.lo fd982bc0b2dc680e
+case Presence.hi 3628ec303fdd4c43
+case Resonance.lo 11da139cef94d6cc
+case Resonance.hi 75069d86c1eb9294
+case Master.lo 5c12513606b24bed
+case Master.hi 41dc7fcd7ef98871
+case Volume.lo b787dcde6ebf19e0
+case Volume.hi 8edcb6f54473ca4f
+case allmax 8a57b63cfae081c7
+case random 4d785ffdb98bd25c

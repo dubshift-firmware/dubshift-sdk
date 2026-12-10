@@ -1,0 +1,13 @@
+# sfuzz golden: fxsdk.py test --bless
+case default e376b42978b62b05
+case mono 26780358d3562955
+case Sustain.lo f50c4ec4d2cd84af
+case Sustain.hi 331ca735b0d46cb3
+case Tone.lo fa7a81488127219f
+case Tone.hi ee35a312f67cdd46
+case Volume.lo d03c05cfef385373
+case Volume.hi 6d0707eb12a4162d
+case Mids.lo 668414607b0b9d60
+case Mids.hi 61333b49f1c6b1b3
+case allmax 6f955baf6b691d4f
+case random 39829892f20100d6

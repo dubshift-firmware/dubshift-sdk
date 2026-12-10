@@ -1,0 +1,36 @@
+{
+  "id": "0xae80d710",
+  "name": "1x12 Open",
+  "nparam": 4,
+  "params": [
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mic",
+      "unit": 4
+    },
+    {
+      "flags": 1,
+      "hi": 12,
+      "lo": -12,
+      "name": "Low",
+      "unit": 3
+    },
+    {
+      "flags": 1,
+      "hi": 12,
+      "lo": -12,
+      "name": "High",
+      "unit": 3
+    },
+    {
+      "flags": 33,
+      "hi": 12,
+      "lo": -24,
+      "name": "Level",
+      "unit": 3
+    }
+  ],
+  "ver": 1
+}

@@ -1,0 +1,13 @@
+# chorus golden: fxsdk.py test --bless
+case default dfc208ee6ea06748
+case mono c7709fadee701eed
+case Rate.lo e64368d6822007d5
+case Rate.hi f76314e41a82ec2d
+case Depth.lo 9a923fff1259a40a
+case Depth.hi b3ba98766441610f
+case Mix.lo d44a9b6aaca0e174
+case Mix.hi 533815eb0b15a83f
+case Tone.lo daef24d13b4aa382
+case Tone.hi 37be27ce8ababcd9
+case allmax 49d66fe88e676233
+case random 6ff688cdd32d06ef

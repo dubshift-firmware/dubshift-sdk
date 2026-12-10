@@ -1,0 +1,11 @@
+# eq_pair golden: fxsdk.py test --bless
+case default 1cbdad2b4e6bf4ff
+case mono 1df528b7a2155b59
+case Freq.lo 34e73631689f44d5
+case Freq.hi 34e73631689f44d5
+case Gain.lo 68a38c89af8cb8b5
+case Gain.hi 285b32b98b13d331
+case Q.lo 34e73631689f44d5
+case Q.hi 34e73631689f44d5
+case allmax 0f9d6b33ccd99202
+case random 9aba3fac57970972

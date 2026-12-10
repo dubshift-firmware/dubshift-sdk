@@ -1,0 +1,43 @@
+{
+  "id": "0x0c491d80",
+  "name": "TapeEcho",
+  "nparam": 5,
+  "params": [
+    {
+      "flags": 2,
+      "hi": 480,
+      "lo": 30,
+      "name": "Time",
+      "unit": 2
+    },
+    {
+      "flags": 33,
+      "hi": 110,
+      "lo": 0,
+      "name": "Feedback",
+      "unit": 4
+    },
+    {
+      "flags": 2,
+      "hi": 12000,
+      "lo": 800,
+      "name": "Tone",
+      "unit": 1
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Wow",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mix",
+      "unit": 4
+    }
+  ],
+  "ver": 1
+}

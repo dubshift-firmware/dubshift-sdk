@@ -1,0 +1,17 @@
+# phaser golden: fxsdk.py test --bless
+case default 32d17a0246213491
+case mono 2ef6475f917968a5
+case Rate.lo 659799a889dedb36
+case Rate.hi e8800710fc70a395
+case Depth.lo bf52d01f6fa42e63
+case Depth.hi ccf06a4c7ba0013d
+case Center.lo f1adacc0747dcd12
+case Center.hi 1364da5cd49097fb
+case Feedback.lo ccf06a4c7ba0013d
+case Feedback.hi 58415ba9702fe204
+case Stages.lo ccf06a4c7ba0013d
+case Stages.hi 5bc37f2943511ef5
+case Mix.lo f1ac8049d095fe18
+case Mix.hi 94169499e05acb24
+case allmax 257f50a3b0803cff
+case random 419122452da8c9b2

@@ -1,0 +1,21 @@
+# chime_30 golden: fxsdk.py test --bless
+case default 99dde10d0b4c5117
+case mono 01091e401a9e2751
+case Gain.lo 85d53e5f53b11f45
+case Gain.hi 696958b741d2035f
+case Bass.lo 5991aa4e89ea3f1c
+case Bass.hi 71d1ace736d6234c
+case Middle.lo 0ecf427d46cd15d4
+case Middle.hi 910aabccc9e2d572
+case Treble.lo b29baa14ee9b0251
+case Treble.hi 8f0a137d83e23fdf
+case Presence.lo 47fdc5cfd01f1a14
+case Presence.hi 76155c1719e28c5f
+case Resonance.lo 6a94ebb4ba36188f
+case Resonance.hi 935db5dfc4bcca2c
+case Master.lo 5d5a2191de9c0ed9
+case Master.hi 6dcc9acce468d079
+case Volume.lo 48379feafae7f42e
+case Volume.hi c3a356a8901c96b6
+case allmax f3c2eea69312c08c
+case random da21f2ba25b4bfab

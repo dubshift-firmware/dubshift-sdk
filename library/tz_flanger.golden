@@ -1,0 +1,13 @@
+# tzfl golden: fxsdk.py test --bless
+case default 07e801a3145c2ba5
+case mono ba25a908d68980a5
+case Rate.lo ab95cd16c3ce69b7
+case Rate.hi 71a3c691dddf5363
+case Depth.lo 3fd4ebc4ab9ce325
+case Depth.hi 73423d6e55f501e4
+case Feedback.lo a1c6bfee8dd4c664
+case Feedback.hi 0048198e0bb2724a
+case Mode.lo 762d97ae7c370fdd
+case Mode.hi 7e37248920bf1d10
+case allmax 3d70d77d9b3e43e6
+case random 6ed6a967724ab3c7

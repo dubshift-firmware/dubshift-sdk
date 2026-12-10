@@ -1,0 +1,15 @@
+# tpldly golden: fxsdk.py test --bless
+case default 7d2b727bf28dbfe0
+case mono 942bbdd6a952bc05
+case Time.lo 986a9d6ed117cc4f
+case Time.hi 986a9d6ed117cc4f
+case Feedback.lo 986a9d6ed117cc4f
+case Feedback.hi 986a9d6ed117cc4f
+case Mix.lo e336f046dc040cea
+case Mix.hi a72876f798081f98
+case Rate.lo 986a9d6ed117cc4f
+case Rate.hi 986a9d6ed117cc4f
+case Depth.lo 986a9d6ed117cc4f
+case Depth.hi 986a9d6ed117cc4f
+case allmax a3fb4f41d6ebbe65
+case random 63fe044694e07b17

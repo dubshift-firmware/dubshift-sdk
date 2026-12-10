@@ -1,0 +1,11 @@
+# mdrive golden: fxsdk.py test --bless
+case default 295ceb9d4494cce7
+case mono 8f9d8e022b65eb31
+case Drive.lo c32651c1dcff080d
+case Drive.hi 3faeab506b37bf47
+case Tone.lo d931a63310d1c1c9
+case Tone.hi b33f8370552b0c9a
+case Level.lo 1ed477ba13bbff53
+case Level.hi fc7953c825d24dba
+case allmax d1800f5e8bf2e44c
+case random 8df3d390289b0507

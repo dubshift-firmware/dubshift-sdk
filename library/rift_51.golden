@@ -1,0 +1,21 @@
+# rift_51 golden: fxsdk.py test --bless
+case default 789177d293d6c97e
+case mono efcc4b5acfe81871
+case Gain.lo 52ffec02398bf9b2
+case Gain.hi 8e4cbe62cb4c9c50
+case Bass.lo 7f14482a3a647f78
+case Bass.hi 3f41d58d7b67eb3e
+case Middle.lo 9d1513ca20432720
+case Middle.hi 64a7d0bef0320033
+case Treble.lo e4593d430b21a25c
+case Treble.hi 83eee4d4f8cd909d
+case Presence.lo edb17345d34edb53
+case Presence.hi 65e01249b37dba5e
+case Resonance.lo e424c4ed95ba05a4
+case Resonance.hi cdb6821bfd3ba489
+case Master.lo e70edc40a0983fa9
+case Master.hi 3afbaebff6d413b6
+case Volume.lo 1575be00e4534a3e
+case Volume.hi e29bc3fc297d2b7d
+case allmax d093b67e280851e6
+case random fa7a97d23cef167a

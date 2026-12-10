@@ -1,0 +1,57 @@
+{
+  "id": "0x06d20ada",
+  "name": "Analog Delay",
+  "nparam": 7,
+  "params": [
+    {
+      "flags": 2,
+      "hi": 900,
+      "lo": 40,
+      "name": "Time",
+      "unit": 2
+    },
+    {
+      "flags": 33,
+      "hi": 110,
+      "lo": 0,
+      "name": "Feedback",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mix",
+      "unit": 4
+    },
+    {
+      "flags": 2,
+      "hi": 6000,
+      "lo": 800,
+      "name": "Tone",
+      "unit": 1
+    },
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mod",
+      "unit": 4
+    },
+    {
+      "flags": 8,
+      "hi": 1,
+      "lo": 0,
+      "name": "Sync",
+      "unit": 0
+    },
+    {
+      "flags": 1,
+      "hi": 2,
+      "lo": 0.125,
+      "name": "Beats",
+      "unit": 6
+    }
+  ],
+  "ver": 1
+}

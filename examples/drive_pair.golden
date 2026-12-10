@@ -1,0 +1,11 @@
+# drive_pair golden: fxsdk.py test --bless
+case default 08f4e144593bfd38
+case mono 57cb6d5217f9ec25
+case Drive.lo 9795ead09fcdb906
+case Drive.hi 3ccfe06ff6d181a5
+case Tone.lo 4f88861a2f7efaf8
+case Tone.hi 616b2a84c32a49f5
+case Level.lo bdae7736e584beb6
+case Level.hi 24637176e2766614
+case allmax b4ea5b43a8762470
+case random 3b850b5c3f31309b

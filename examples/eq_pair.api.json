@@ -1,0 +1,29 @@
+{
+  "id": "0x16c1fb37",
+  "name": "PeakEQPair",
+  "nparam": 3,
+  "params": [
+    {
+      "flags": 2,
+      "hi": 12000,
+      "lo": 60,
+      "name": "Freq",
+      "unit": 1
+    },
+    {
+      "flags": 1,
+      "hi": 15,
+      "lo": -15,
+      "name": "Gain",
+      "unit": 3
+    },
+    {
+      "flags": 2,
+      "hi": 8,
+      "lo": 0.3,
+      "name": "Q",
+      "unit": 0
+    }
+  ],
+  "ver": 1
+}

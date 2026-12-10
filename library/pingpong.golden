@@ -1,0 +1,17 @@
+# pingpong golden: fxsdk.py test --bless
+case default 4c6f2d1ed8ba2db2
+case mono 61a5b7ab2a4fe1b1
+case Time.lo 34e73631689f44d5
+case Time.hi 34e73631689f44d5
+case Feedback.lo 34e73631689f44d5
+case Feedback.hi 34e73631689f44d5
+case Mix.lo 34e73631689f44d5
+case Mix.hi 34e73631689f44d5
+case Tone.lo 34e73631689f44d5
+case Tone.hi 34e73631689f44d5
+case Sync.lo 34e73631689f44d5
+case Sync.hi 34e73631689f44d5
+case Beats.lo 34e73631689f44d5
+case Beats.hi 34e73631689f44d5
+case allmax 6566dcc567edb116
+case random da47d19e2d801cd8

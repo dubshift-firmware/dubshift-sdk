@@ -1,0 +1,13 @@
+# sludge golden: fxsdk.py test --bless
+case default fbbf1316d798fa97
+case mono 3c48bd690c5ead25
+case Wool.lo c81bec5046e07749
+case Wool.hi 9ed47a0ff0d950b6
+case Pinch.lo 4ffef24054378814
+case Pinch.hi 31269b2e38e089be
+case EQ.lo 3c933c60ec9456dc
+case EQ.hi db2043005b7a256d
+case Output.lo 24cffb1622634375
+case Output.hi 7a2a5f0a29d1b4e1
+case allmax 169ffc274bbbd793
+case random 619383ae56238453

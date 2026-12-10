@@ -1,0 +1,13 @@
+# c4m golden: fxsdk.py test --bless
+case default 7d07095f83f2a591
+case mono e1ba0ce41b504b7d
+case Mic.lo 6f0db3204d626af9
+case Mic.hi 91995a3c8f489d11
+case Low.lo 4794575deefae507
+case Low.hi 89b77ef049d50e2d
+case High.lo 09857463c2df5915
+case High.hi 655dc503330bbce2
+case Level.lo 85280d53bb1eeea2
+case Level.hi 30093af86ab369b1
+case allmax 9aa37b727246bf4d
+case random b0e28f513ff586ca

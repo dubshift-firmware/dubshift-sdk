@@ -1,0 +1,50 @@
+{
+  "id": "0x48f99f5a",
+  "name": "Titan Fuzz",
+  "nparam": 6,
+  "params": [
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Gain",
+      "unit": 4
+    },
+    {
+      "flags": 1,
+      "hi": 15,
+      "lo": -15,
+      "name": "Bass",
+      "unit": 3
+    },
+    {
+      "flags": 1,
+      "hi": 15,
+      "lo": -15,
+      "name": "Treble",
+      "unit": 3
+    },
+    {
+      "flags": 33,
+      "hi": 12,
+      "lo": -30,
+      "name": "Level",
+      "unit": 3
+    },
+    {
+      "flags": 16,
+      "hi": 2,
+      "lo": 0,
+      "name": "Mode",
+      "unit": 0
+    },
+    {
+      "flags": 1,
+      "hi": 100,
+      "lo": 0,
+      "name": "Gate",
+      "unit": 4
+    }
+  ],
+  "ver": 1
+}

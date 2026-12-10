@@ -1,0 +1,57 @@
+{
+  "id": "0xea64685e",
+  "name": "AutoWah",
+  "nparam": 7,
+  "params": [
+    {
+      "flags": 16,
+      "hi": 1,
+      "lo": 0,
+      "name": "Mode",
+      "unit": 0
+    },
+    {
+      "flags": 1,
+      "hi": 24,
+      "lo": -24,
+      "name": "Sens",
+      "unit": 3
+    },
+    {
+      "flags": 34,
+      "hi": 10,
+      "lo": 0.1,
+      "name": "Rate",
+      "unit": 1
+    },
+    {
+      "flags": 2,
+      "hi": 1500,
+      "lo": 150,
+      "name": "Low",
+      "unit": 1
+    },
+    {
+      "flags": 2,
+      "hi": 6000,
+      "lo": 600,
+      "name": "High",
+      "unit": 1
+    },
+    {
+      "flags": 2,
+      "hi": 12,
+      "lo": 0.7,
+      "name": "Q",
+      "unit": 0
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mix",
+      "unit": 4
+    }
+  ],
+  "ver": 1
+}

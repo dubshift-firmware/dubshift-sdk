@@ -1,0 +1,19 @@
+# adelay golden: fxsdk.py test --bless
+case default 9a8d2247a4c5429b
+case mono 59a5b8dcc0519531
+case Time.lo 34e73631689f44d5
+case Time.hi 34e73631689f44d5
+case Feedback.lo 34e73631689f44d5
+case Feedback.hi 34e73631689f44d5
+case Mix.lo 34e73631689f44d5
+case Mix.hi 34e73631689f44d5
+case Tone.lo 34e73631689f44d5
+case Tone.hi 34e73631689f44d5
+case Mod.lo 34e73631689f44d5
+case Mod.hi 34e73631689f44d5
+case Sync.lo 34e73631689f44d5
+case Sync.hi 34e73631689f44d5
+case Beats.lo 34e73631689f44d5
+case Beats.hi 34e73631689f44d5
+case allmax 56b6d8fa46015207
+case random fe244470ff60a05f

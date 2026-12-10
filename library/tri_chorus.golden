@@ -1,0 +1,13 @@
+# tchorus golden: fxsdk.py test --bless
+case default 3bb6f849511d4982
+case mono 37d201511229b439
+case Rate.lo 0f7b86a5621ebd02
+case Rate.hi 7e262582593f6673
+case Depth.lo 7a6e071f9d61da6e
+case Depth.hi 4c6b015f99255bd7
+case Mix.lo d44a9b6aaca0e174
+case Mix.hi 0d9f26fb8f287a29
+case Tone.lo b1759453b0c644d1
+case Tone.hi 09d258a896b653b8
+case allmax b4affc7e19d7b2b2
+case random abe40cff2ecbf5f5

@@ -1,0 +1,13 @@
+# c1o golden: fxsdk.py test --bless
+case default 7ec2e71204614a6b
+case mono f32729375df19509
+case Mic.lo 8ec7756ff5c739e2
+case Mic.hi ec19c726734f1d3e
+case Low.lo 9d347c6dedf5ea0a
+case Low.hi 733ed2e421231784
+case High.lo b85f13208ff2d071
+case High.hi 28e84c5f440f232f
+case Level.lo 503aeda7e33a73ba
+case Level.hi 3aa7f7e28de0550d
+case allmax c0545ff9526ccefb
+case random cd957e81e47a933a

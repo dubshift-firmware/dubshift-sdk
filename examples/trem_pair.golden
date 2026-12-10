@@ -1,0 +1,13 @@
+# trem_pair golden: fxsdk.py test --bless
+case default 33dfce7ebf0ca9fd
+case mono 9ec578dc3512188d
+case Rate.lo 59a2f37a59a13cf9
+case Rate.hi f323ba465585e115
+case Depth.lo a8be863de0596c59
+case Depth.hi 7cea4bc274a6fed6
+case Shape.lo 66d1e7cae17fc83e
+case Shape.hi b6ae60a00a6d59a2
+case Stereo.lo 66d1e7cae17fc83e
+case Stereo.hi ea4056a3bbba8324
+case allmax d7f79074d154b826
+case random 64348053e1e36fdb

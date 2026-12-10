@@ -1,0 +1,19 @@
+# aw golden: fxsdk.py test --bless
+case default b39b12787e2c5ea3
+case mono 67e748a0e122413d
+case Mode.lo 81b3843fb04bb411
+case Mode.hi 41f41e9f3be30158
+case Sens.lo b42b6505b61b8247
+case Sens.hi d850a92d95ca7fc2
+case Rate.lo 81b3843fb04bb411
+case Rate.hi 81b3843fb04bb411
+case Low.lo 6d0b6728dc1cf48b
+case Low.hi ce0b4e3eed3368b7
+case High.lo bafc3b71ecdd0333
+case High.hi 16035ec624b07d64
+case Q.lo c3095790e6111b95
+case Q.hi a08f710ab7f36a25
+case Mix.lo bd686ed1da76bec2
+case Mix.hi 81b3843fb04bb411
+case allmax 793f5ce240c06b8a
+case random 44d7ab44aa180089

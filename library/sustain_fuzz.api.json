@@ -1,0 +1,36 @@
+{
+  "id": "0x51276638",
+  "name": "Sustain Fuzz",
+  "nparam": 4,
+  "params": [
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Sustain",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Tone",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 12,
+      "lo": -30,
+      "name": "Volume",
+      "unit": 3
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mids",
+      "unit": 4
+    }
+  ],
+  "ver": 2
+}

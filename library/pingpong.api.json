@@ -1,0 +1,50 @@
+{
+  "id": "0xceac1ceb",
+  "name": "PingPong",
+  "nparam": 6,
+  "params": [
+    {
+      "flags": 2,
+      "hi": 450,
+      "lo": 40,
+      "name": "Time",
+      "unit": 2
+    },
+    {
+      "flags": 33,
+      "hi": 95,
+      "lo": 0,
+      "name": "Feedback",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mix",
+      "unit": 4
+    },
+    {
+      "flags": 2,
+      "hi": 12000,
+      "lo": 1000,
+      "name": "Tone",
+      "unit": 1
+    },
+    {
+      "flags": 8,
+      "hi": 1,
+      "lo": 0,
+      "name": "Sync",
+      "unit": 0
+    },
+    {
+      "flags": 1,
+      "hi": 1,
+      "lo": 0.125,
+      "name": "Beats",
+      "unit": 6
+    }
+  ],
+  "ver": 1
+}

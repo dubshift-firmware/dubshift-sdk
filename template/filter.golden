@@ -1,0 +1,13 @@
+# tplflt golden: fxsdk.py test --bless
+case default 03e9858264cd26a7
+case mono ce4b57ddde603605
+case Mode.lo bb10f68cace81b26
+case Mode.hi b74d43e1fa98971b
+case Cutoff.lo b893324c3d516cff
+case Cutoff.hi 4cb9d325b3cf3ab7
+case Resonance.lo eb7b2b2b0cf57976
+case Resonance.hi aa10430ad4cf93c5
+case Mix.lo b790eccc672b89dc
+case Mix.hi bb10f68cace81b26
+case allmax 659ac8045bec0d18
+case random 1e7882514c40c75a

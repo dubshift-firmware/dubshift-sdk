@@ -1,0 +1,15 @@
+# flanger golden: fxsdk.py test --bless
+case default 1e5eefc4a09c9289
+case mono 6ad14a78abd7f535
+case Rate.lo 4f60ac151fcd5de4
+case Rate.hi 1bb13bd3b7ac533f
+case Depth.lo 763a6c6f8863e1d7
+case Depth.hi 1da14dc7382d4941
+case Manual.lo 528e91f2456e1bac
+case Manual.hi 00465718db1b2946
+case Feedback.lo cf27498e2f9895a5
+case Feedback.hi 812bd1456995cad5
+case Mix.lo 0bbffdcad564282f
+case Mix.hi 782966e988624e38
+case allmax 3f68644c9d4afe79
+case random 6977203e78491096

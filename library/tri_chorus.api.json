@@ -1,0 +1,36 @@
+{
+  "id": "0x0d1d9c60",
+  "name": "Tri Chorus",
+  "nparam": 4,
+  "params": [
+    {
+      "flags": 2,
+      "hi": 3,
+      "lo": 0.05,
+      "name": "Rate",
+      "unit": 1
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Depth",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Mix",
+      "unit": 4
+    },
+    {
+      "flags": 2,
+      "hi": 12000,
+      "lo": 1500,
+      "name": "Tone",
+      "unit": 1
+    }
+  ],
+  "ver": 1
+}

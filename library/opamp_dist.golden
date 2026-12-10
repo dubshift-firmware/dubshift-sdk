@@ -1,0 +1,11 @@
+# rdist golden: fxsdk.py test --bless
+case default ed20051cd7a9454a
+case mono ceece2534b99bcc9
+case Distortion.lo c11d3abdc1d64a71
+case Distortion.hi 9860dfc777ac9648
+case Filter.lo 9a9c7d317b404fd2
+case Filter.hi 9594644278188573
+case Level.lo 3a4e9eff6b68250a
+case Level.hi c532c132f5a0f4d6
+case allmax 8ae99c1dd6fa0e79
+case random 6c3e9b69a241ba90

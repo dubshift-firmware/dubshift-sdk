@@ -1,0 +1,29 @@
+{
+  "id": "0xe5084b59",
+  "name": "OpAmp Dist",
+  "nparam": 3,
+  "params": [
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Distortion",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 100,
+      "lo": 0,
+      "name": "Filter",
+      "unit": 4
+    },
+    {
+      "flags": 33,
+      "hi": 12,
+      "lo": -30,
+      "name": "Level",
+      "unit": 3
+    }
+  ],
+  "ver": 2
+}

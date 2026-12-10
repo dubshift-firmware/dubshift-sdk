@@ -1,0 +1,11 @@
+# trem golden: fxsdk.py test --bless
+case default 147db8bd02f0e4d7
+case mono 9880e781b2a6abf5
+case Rate.lo 319f8dc564c7ff9f
+case Rate.hi fe013f658fb6c638
+case Depth.lo c4f0c50dd15e4a39
+case Depth.hi 058cd8c15b56e81d
+case Shape.lo a39e70957a58a08b
+case Shape.hi 17e967bc140c7e6e
+case allmax b2d5f28050d47c01
+case random cdade3f6ede4e4ca
