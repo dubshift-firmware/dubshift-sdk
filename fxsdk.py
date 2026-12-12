@@ -965,6 +965,10 @@ def cmd_pack(a):
         print('packed %s  (%d bytes: code %d, data %d, %d relocations, %d params, arena %d B, cost %s)'
               % (path, len(blob), d['code'], d['data'], d['relocs'], len(info['params']), d['l1'],
                  '%.1f %%' % (100.0 * cost / stomp_mod().BLOCK_CYCLES) if cost else 'not measured'))
+        if d.get('rt'):
+            print('note: integer / or %% in this module (%s, built into it): the SHARC has no divide instruction, '
+                  'each one costs ~1 %% of the DSP - fine once per block, ~30 %% inside a per-sample loop. Keep them '
+                  'out of the sample loop (count with a wrapping counter, or use float math).' % ', '.join(d['rt']))
         spec, errs = check_sfx(path)
         drop_refused(path, errs)
         print('check: ok')

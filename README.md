@@ -107,6 +107,9 @@ copy and change them freely (MIT).
   nothing: set or reset each one with its fxlib function, or copy field by field.
 * **divide with `fx_div(a, b)`** - not `/`, unless the divisor is a constant power of two: the Stomp has no IEEE
   divide, so `/` gives it a slightly different result and its bit-exact check fails.
+* **integer `/` and `%` work, but cost** - the SHARC has no divide instruction, so each one is a ~3000-cycle
+  routine (built into your module automatically): ~1 % of the DSP once per block, ~30 % in a per-sample loop. Keep
+  them out of the sample loop; a power-of-two divisor on an `unsigned` is a free shift/mask.
 * **delays: use the cursor** - `fx_dcur` (fxlib) for echo taps, opened once per block on `c->ext`; on the Stomp it is
   the DSP's circular-buffer hardware (the delay example went 13 % -> 6 % of the DSP with it). Put each loop that uses
   one in an `FX_INLINE` function; change the tap with a crossfade (`examples/delay_sync.c`), keep `fx_dly_get`
