@@ -11,7 +11,7 @@
 #include "fx.h"
 #include "fxlib.h"
 
-#define AD_N 39800                              /* 902 ms mono: 159 200 B of ext (Mini <= 160 KB) */
+#define AD_N 39800                              /* 902 ms mono: 159 200 B of ext (Mini <= 192 KB) */
 
 enum { AD_TIME, AD_FDBK, AD_MIX, AD_TONE, AD_MOD, AD_SYNC, AD_BEATS };
 

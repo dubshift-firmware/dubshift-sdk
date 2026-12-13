@@ -5,8 +5,7 @@
  * fx_softclip in the feedback path, so even Feedback 110 % saturates instead of blowing up; a one-pole lowpass in the
  * loop (each repeat darker); the ext arena for the line (cleared in init). Delay category.
  *
- * Memory: 2 x 22050 frames x 4 B = 172 KB of ext (Stomp: fine, 256 KB max; Mini 2.2: no ext pool for loaded modules
- * yet, the SDK says so at build time).
+ * Memory: 2 x 22050 frames x 4 B = 176400 B of ext. Fits Mini 2.2 (192 KB) and Stomp (256 KB).
  */
 #define FX_FLAGS FXF_TAIL
 #include "fx.h"

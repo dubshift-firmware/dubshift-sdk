@@ -3,6 +3,11 @@
 Write an effect as one C file, test it on your computer without a pedal, and get a module for the **Ampero Mini**
 and the **Ampero II Stomp** running Dubshift firmware. MIT licensed. Effects only.
 
+For local tests, install Python 3 and `clang` with `llvm-nm` (any recent LLVM). You can test without a pedal.
+
+Modules run on **Dubshift Stomp 2.1** or newer (7 fast Module slots; Stomp 2.0.x takes the `--l2` build) and on
+**Dubshift Mini Groovebox 2.2** or newer.
+
 ```sh
 ./fxsdk.py new mydrive                  # copy the template into ./mydrive.c
 ./fxsdk.py new myecho --template delay  # or: a modulated echo (ext buffer, slewed time), --template filter
@@ -12,13 +17,20 @@ $EDITOR mydrive.c
 ./fxsdk.py submit mydrive.c             # the build service: -> out/mydrive.mini.sfx, out/mydrive.stomp.sfx
 ```
 
-Then install the `.sfx` from https://dubshift.dev/library (Chrome / Edge, USB). A module only ever sees `fx.h`,
-`fxmath.h` and `fxlib.h`: one source, both pedals.
+Use the file for your pedal. The same C source builds for both targets, but their `.sfx` files are different.
 
-Requirements: Python 3 and `clang` with `llvm-nm` (any recent LLVM). Nothing else, no vendor toolchain, no pedal.
+## Install on Ampero Mini
 
-Modules run on **Dubshift Stomp 2.1** or newer (7 fast Module slots; Stomp 2.0.x takes the `--l2` build) and on
-**Dubshift Mini 2.2** (not released yet: Mini modules can be built and tested now, installed once 2.2 is out).
+1. Run [Dubshift Groovebox 2.2.0](https://dubshift.dev/groovebox#install) on your Mini. The release
+   identifies itself as `2.2.0-ux3` on the pedal. Stock Hotone firmware and Dubshift Patch 1.x cannot load these effects.
+2. Start the pedal normally, close the Hotone editor and connect over USB. In desktop Chrome or Edge,
+   open the [effects library](https://dubshift.dev/library), connect the Mini, drop in `out/mydrive.mini.sfx` and click **Install**.
+3. On the pedal, open **EXT → Chain**, tap **+** in an empty slot and choose your effect.
+   Tap its body to edit it, tap its switch to bypass it or drag the top to move it among the nine slots.
+
+For projects from 2.1, install **Mini Basics** from the library to restore Drive, Compressor, EQ, Chorus
+and Tremolo. Keep a separate 2.1 copy before saving in 2.2. The [browser editor](https://dubshift.dev/editor/)
+can also edit your chain over USB.
 
 ## What `test` checks (on your computer)
 
@@ -125,11 +137,35 @@ copy and change them freely (MIT).
 |---|---|---|
 | block | 64 frames | 32 frames |
 | tempo (`c->spb`) | yes (0 if the pedal has no tempo: have a fallback) | yes |
-| container | 16368 B (Mini 2.2.0-fx3+; 8 KB before) | 16368 B (SHARC code: 2 / 4 / 6 B per instruction in L1) |
-| loaded module memory | state <= 4016 B, ext <= 192 KB (160 KB before Mini 2.2.0-fx3) | state <= 16 KB, ext <= 256 KB |
+| container | 16368 B including metadata | 16368 B (SHARC code: 2 / 4 / 6 B per instruction in L1) |
+| loaded module memory | state <= 4016 B, ext <= 192 KB | state <= 16 KB, ext <= 256 KB |
 | knobs reachable | first 8 params, with the module's own names, units and ranges | all 16 |
 | cost | measured by the pedal | measured by the build service, in % of the DSP: SHARC emulator cycles x1.15 (L1: matched the pedal on the bench, Titan Fuzz 6 %; an L2 figure is scaled to the pedal, 23 %) |
 | code runs from | tightly coupled RAM | L1, one cycle per instruction (Stomp 2.1: every Module slot; `--l2` packs for the L2 slots of 2.0.x, ~13 cycles per instruction) |
+
+## Optional EXT graphs on Mini
+
+Mini 2.2 draws a schematic curve from knob positions for effects with **one to five parameters**.
+Effects with more parameters use the available space for controls. The first eight parameters are
+accessible on the pedal. A custom effect without graph metadata still works.
+
+For the delay template from the quick start, build the module and attach a graph before installing it.
+
+```sh
+./fxsdk.py submit myecho.c
+python3 fxviz.py out/myecho.mini.sfx delay 2 1 0 -o out/myecho-viz.mini.sfx
+./fxsdk.py check out/myecho-viz.mini.sfx
+```
+
+Install `myecho-viz.mini.sfx`. Indices start at zero and follow the order in your parameter table.
+Here the delay graph reads Mix (2), Feedback (1) and Time (0). Run `python3 fxviz.py --help` for
+the parameter order of each template. Choose a new output path each time. The tool preserves
+the module ID and DSP bytes, checks the size limit and recalculates the CRC.
+
+The optional eight-byte record sits after the three NUL-terminated strings and their four-byte
+alignment padding, before the Mini PIC code. It contains ASCII `VIZ1`, one template byte
+(0 compressor, 1 drive, 2 EQ, 3 chorus, 4 tremolo, 5 delay, 6 reverb) and three parameter
+indices in role order. Unused indices are 255. Stomp modules do not use this record.
 
 ## `.sfx` v1 container
 

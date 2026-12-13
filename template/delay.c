@@ -8,7 +8,7 @@
  *   - an LFO from fx_sin01 with its phase kept in st, wrapped every frame (never drifts, never NaN);
  *   - st holds only small numbers; the write index lives in the fx_dly cursor we rebuild from st every block.
  *
- * Memory: 2 x 16384 frames x 4 B = 128 KB of ext (371 ms per channel) - fits the Mini (160 KB per module) and the
+ * Memory: 2 x 16384 frames x 4 B = 128 KB of ext (371 ms per channel) - fits the Mini (192 KB per module) and the
  * Stomp (256 KB). Need longer? Store int16 instead of float (half the bytes) or drop to mono.
  * Cost (emulators, 2026-11-24): Stomp ~22 % of the DSP with the code in L2 (the per-frame interpolated reads and the
  * soft clip's division); a hard clip (fx_clamp) instead of fx_softclip saves ~4.5 points and sounds harsher.

@@ -6,7 +6,7 @@
  * tap to the new one (no clicks, no pitch bend, and no per-frame interpolation cost), a switch (FX_BOOL) and a fallback
  * when the pedal reports no tempo (spb == 0).
  *
- * Memory: 2 x 15440 frames x 4 B = 123.5 KB of ext. A loaded module may use up to 160 KB on the Mini 2.2 (its slot's
+ * Memory: 2 x 15440 frames x 4 B = 123520 B of ext. A loaded module may use up to 192 KB on the Mini 2.2 (its slot's
  * own SDRAM window) and 256 KB on the Stomp.
  */
 #define FX_FLAGS (FXF_TEMPO | FXF_TAIL)
